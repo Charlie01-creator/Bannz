@@ -22,7 +22,7 @@ window.SITE = {
   },
   /* Images: set src to a file in assets/img/ (e.g. 'assets/img/exterior.webp') once the cafe authorises it. */
   images: {
-    hero:  { src: '', alt: 'Bannz Cafe, Namagunga', label: 'the cafe or a signature dish, wide landscape for the full-bleed hero' },
+    hero:  { src: 'assets/img/36.jpg', alt: 'Bannz Cafe, Namagunga', label: 'the cafe or a signature dish, wide landscape for the full-bleed hero' },
     about: { src: '', alt: 'Inside Bannz Cafe', label: 'the cafe interior (portrait)' },
     about2:{ src: '', alt: 'A dish at Bannz Cafe', label: 'a plated dish, close up (square)' },
     exp1:  { src: '', alt: 'The space at Bannz Cafe', label: 'the space (portrait)' },
