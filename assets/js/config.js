@@ -24,7 +24,7 @@ window.SITE = {
   images: {
     hero:  { src: 'assets/img/36.jpg', alt: 'Bannz Cafe, Namagunga', label: 'the cafe or a signature dish, wide landscape for the full-bleed hero' },
     about: { src: 'assets/img/31.jpg', alt: 'Inside Bannz Cafe', label: 'the cafe interior (portrait)' },
-    about2:{ src: 'assets/img/33.jpg', alt: 'A dish at Bannz Cafe', label: 'a plated dish, close up (square)' },
+    about2:{ src: 'assets/img/30.jpg', alt: 'A dish at Bannz Cafe', label: 'a plated dish, close up (square)' },
     exp1:  { src: 'assets/img/35.jpg', alt: 'The space at Bannz Cafe', label: 'the space (portrait)' },
     exp2:  { src: 'assets/img/34.jpg', alt: 'A table at Bannz Cafe', label: 'a laid table (portrait)' },
     exp3:  { src: 'assets/img/21.jpg', alt: 'Details at Bannz Cafe', label: 'a detail: cup, counter or decor (portrait)' },
